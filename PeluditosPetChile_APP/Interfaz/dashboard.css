@@ -1262,6 +1262,17 @@ body {
    21. PIE DE PÁGINA
    ========================================================= */
 
+@media (min-width: 1025px) {
+  .app-content:has(#vistaInicio:not([hidden])) main {
+    flex: 0 0 auto;
+    padding-bottom: 10px;
+  }
+
+  .app-content:has(#vistaInicio:not([hidden])) footer {
+    padding: 8px 36px 10px;
+  }
+}
+
 .app-content footer {
   padding: 22px 36px 30px;
 

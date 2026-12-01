@@ -50,7 +50,7 @@ También corregimos la eliminación de clientes. Flowable cancela las tareas, lo
 
 En la revisión de formularios, validamos los teléfonos y comprobamos que un número chileno con o sin `+56` identifica al mismo contacto. Las tareas muestran la última descripción guardada en la ficha de esa consulta. [Pruebas de formularios](Pruebas/Recorridos/formularios-verificados.json).
 
-- **30 de noviembre.** Actualizamos el logo y el nombre de la barra lateral, simplificamos el mensaje de la bandeja vacía y agregamos el acceso directo al paquete de Windows. [Acta de avance](Actas/Acta-2026-11-30.md).
+- **30 de noviembre.** Actualizamos el logo y el nombre de la barra lateral, simplificamos el mensaje de la bandeja vacía y agregamos el acceso directo al paquete de Windows. También simplificamos los textos de Inicio, Nueva consulta, Tareas BPMN y la ficha del cliente, y acercamos el pie de Inicio a las tarjetas. [Acta de avance](Actas/Acta-2026-11-30.md).
 
 ## Abrir el paquete para Windows
 
