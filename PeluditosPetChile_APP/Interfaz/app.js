@@ -1636,7 +1636,7 @@ async function cargarTareas() {
       mostrarFilaVacia(
         tablaTareas,
         5,
-        "No existen tareas humanas pendientes."
+        "No existen tareas pendientes."
       );
 
       mostrarMensajeTareas(

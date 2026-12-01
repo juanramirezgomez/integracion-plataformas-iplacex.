@@ -17,6 +17,12 @@ El paquete reúne el dashboard, el servicio Java con Jakarta REST, Flowable OSS 
 
 Consulta la [guía de uso](../Interfaz/GUIA-DE-USO.md) para seguir el recorrido hasta su resultado.
 
+## Dejar el ícono en el Escritorio
+
+Quien prepare el computador debe dejar la carpeta extraída en su ubicación final y abrir **Crear acceso directo** una vez. Windows creará **Peluditos Pet Chile** con el ícono de la torta. La emprendedora puede abrir el programa con doble clic en ese ícono y esperar a que aparezca la página.
+
+El acceso apunta a la carpeta donde se creó. Si se mueve el paquete, retira el acceso anterior y vuelve a crearlo desde la nueva ubicación.
+
 ## Cambiar los puertos
 
 Detén esta copia con [Detener_Peluditos.bat](Detener_Peluditos.bat). En el primer inicio se copia [instalacion.ejemplo.json](instalacion.ejemplo.json) a `.local/instalacion.json`. Para fijar puertos antes de ese primer inicio, crea `.local`, copia ahí el ejemplo con el nombre `instalacion.json` y edítalo.
